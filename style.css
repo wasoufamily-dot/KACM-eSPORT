@@ -1,236 +1,183 @@
-/* ===== Reset & Base ===== */
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&display=swap');
+
 body {
-    font-family: Arial, sans-serif;
-    background: #222;
-    color: #fff;
-    margin: 0;
-    padding: 0;
+  font-family: 'Almarai', sans-serif;
+  background: #f7f7f7;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  text-align: center;
 }
 
-h1, h2, h3 {
-    margin: 0 0 15px;
+.header {
+  background: #b30000;
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-a {
-    color: inherit;
-    text-decoration: none;
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
 }
 
-/* ===== Header ===== */
-header {
-    background: #c00;
-    padding: 20px 0;
-    text-align: center;
+.cart {
+  cursor: pointer;
+  font-size: 18px;
 }
 
-header .logo {
-    width: 100px;
-    border-radius: 50%;
-    margin-bottom: 10px;
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin: 20px;
 }
 
-header h1 {
-    font-size: 2.5em;
-    letter-spacing: 2px;
+.product {
+  background: #fff;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+  transition: transform 0.3s;
 }
 
-header p {
-    font-size: 1.1em;
-    color: #eee;
+.product:hover {
+  transform: translateY(-4px);
 }
 
-/* ===== Navigation ===== */
-nav {
-    background: #111;
-    padding: 10px 0;
-    text-align: center;
+.photo img {
+  width: 100%;
+  border-radius: 12px;
+  transition: 0.3s;
 }
 
-nav a, .join-btn {
-    color: #fff;
-    margin: 0 15px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: color 0.2s, background 0.3s;
+.photo img:hover {
+  transform: scale(1.05);
 }
 
-nav a:hover {
-    color: #c00;
+.pack-title {
+  font-weight: bold;
+  margin-top: 8px;
+  font-size: 16px;
 }
 
-.join-btn {
-    background: #c00;
-    border: none;
-    padding: 8px 15px;
-    border-radius: 5px;
-    cursor: pointer;
+.price {
+  color: #b30000;
+  font-weight: bold;
+  margin: 5px 0;
 }
 
-.join-btn:hover {
-    background: #900;
+.price .old {
+  text-decoration: line-through;
+  color: #666;
+  margin-right: 5px;
 }
 
-/* ===== Sections ===== */
-section {
-    max-width: 900px;
-    margin: 40px auto;
-    background: #333;
-    padding: 30px;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+.price .promo {
+  color: #00aa00;
 }
 
-/* ===== Team Section ===== */
-.team {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
+.btn {
+  background: #b30000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
 }
 
-.leader {
-    background: #444;
-    padding: 15px;
-    border-radius: 6px;
-    width: 220px;
-    text-align: center;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
-    transition: transform 0.2s;
+.btn:hover {
+  background: #850000;
 }
 
-.leader:hover {
-    transform: scale(1.05);
-    background: #c00;
-    color: #fff;
-}
-
-/* Instagram Button for Leaders */
-.insta-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    color: #fff;
-    background: #c13584; /* لون إنستغرام */
-    padding: 6px 12px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 10px;
-    transition: background 0.3s;
-}
-
-.insta-link:hover {
-    background: #e1306c;
-}
-
-.insta-icon {
-    width: 18px;
-    height: 18px;
-    border-radius: 4px;
-}
-
-/* ===== Contact Section ===== */
-#contact a {
-    color: #c00;
-    font-weight: bold;
-    display: inline-block;
-    margin: 5px 0;
-}
-
-/* ===== Footer ===== */
 footer {
-    background: #111;
-    color: #ccc;
-    text-align: center;
-    padding: 15px 0;
-    margin-top: 20px;
+  background: #222;
+  color: white;
+  padding: 10px;
+  font-size: 13px;
+  margin-top: 20px;
 }
 
-/* ===== Modal ===== */
-.modal {
-    display: none;
-    position: fixed;
-    z-index: 1000;
-    padding-top: 80px;
-    left: 0; top: 0;
-    width: 100%; height: 100%;
-    overflow: auto;
-    background: rgba(0,0,0,0.7);
+/* 🆕 شارة المنتج الجديد */
+.new-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: linear-gradient(135deg, #ff0000, #ff6600);
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  animation: pulse 2s infinite;
 }
 
-.modal-content {
-    background: #333;
-    margin: auto;
-    padding: 20px;
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+/* 🧾 سلة المشتريات */
+#cart-page { 
+  display: none;
+  margin: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  background: #eee;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.description {
+  background: #1a1a1a;
+  color: #f3f3f3;
+  border-radius: 15px;
+  padding: 15px 20px;
+  margin: 20px;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+  box-shadow: 0 0 8px rgba(255,0,0,0.3);
+}
+
+.description strong {
+  color: #ff4040;
+}
+
+.description .arabic {
+  font-family: "Almarai", sans-serif;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* 💻 تجاوب للهاتف */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .products {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .photo img {
     border-radius: 10px;
-    width: 80%;
-    max-width: 700px;
-    text-align: center;
-    position: relative;
-}
+  }
 
-.close {
-    position: absolute;
-    right: 15px; top: 10px;
-    font-size: 28px;
-    font-weight: bold;
-    cursor: pointer;
-    color: #fff;
-}
-
-.close:hover {
-    color: #c00;
-}
-
-/* ===== Games in Modal ===== */
-.games {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    margin-top: 20px;
-}
-
-.game {
-    background: #444;
-    padding: 15px;
-    border-radius: 6px;
-    width: 180px;
-    text-align: center;
-    transition: transform 0.2s;
-}
-
-.game:hover {
-    transform: scale(1.05);
-    background: #c00;
-    color: #fff;
-}
-
-.game img {
-    width: 100%;
-    border-radius: 6px;
-    margin-bottom: 10px;
-}
-
-.apply-btn, .disabled-btn {
-    display: block;
-    padding: 8px;
-    border-radius: 5px;
-    margin-top: 8px;
-    font-weight: bold;
-    text-decoration: none;
-    color: #fff;
-}
-
-.apply-btn {
-    background: #28a745;
-}
-
-.apply-btn:hover {
-    background: #218838;
-}
-
-.disabled-btn {
-    background: #555;
-    cursor: not-allowed;
+  .btn {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
 }

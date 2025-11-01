@@ -1,136 +1,189 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="ar">
 <head>
-    <meta charset="UTF-8">
-    <title>KACM Esports</title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lmghoubch__006 Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <!-- ===== Header ===== -->
-    <header>
-        <img src="https://d.top4top.io/p_3528l07jw0.jpg" alt="KACM Logo" class="logo">
-        <h1>KACM Esports</h1>
-        <p>L’équipe Esports officielle de Marrakech</p>
-    </header>
 
-    <!-- ===== Navigation ===== -->
-    <nav>
-        <a href="#about">À propos</a>
-        <a href="#team">Équipe</a>
-        <a href="#contact">Contact</a>
-        <button class="join-btn" onclick="openModal()">Join the team</button>
-    </nav>
+<body dir="rtl">
+  <div class="store">
 
-    <!-- ===== About Section ===== -->
-    <section id="about">
-        <h2>À propos de KACM Esports</h2>
-        <p>
-            KACM Esports est une équipe passionnée de jeux vidéo basée à Marrakech. 
-            Nous participons à des tournois nationaux et internationaux sur différents jeux compétitifs.
-        </p>
-    </section>
-
-    <!-- ===== Team Section ===== -->
-    <section id="Leaders">
-        <h2>Leaders</h2>
-        <div class="Leaders">
-            <!-- Leader 1 -->
-            <div class="leader">
-                <strong>Oualid JAABARI</strong><br>
-                Leader
-                <br>
-                <a href="https://www.instagram.com/oualid_jaabari?igsh=eTBuY3owZmx1dHF6" target="_blank" class="insta-link">
-                    <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="IG" class="insta-icon">
-                    Instagram
-                </a>
-            </div>
-            <!-- Leader 2 -->
-            <div class="leader">
-                <strong>Youssef BARKAMBIRI</strong><br>
-                Co-Leader
-                <br>
-                <a href="https://www.instagram.com/its__barkambiri__7?igsh=NXlyZnVxdDgyOGpi" target="_blank" class="insta-link">
-                    <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="IG" class="insta-icon">
-                    Instagram
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== Contact Section ===== -->
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>
-            📧 Gmail : 
-            <a href="mailto:off.kacmesport@gmail.com">off.kacmesport@gmail.com</a><br>
-            💬 Discord : 
-            <a href="https://discord.gg/2tJYp6RWRa" target="_blank">Rejoindre le serveur</a><br>
-            📸 Instagram : 
-            <a href="https://www.instagram.com/kacmesport_off?utm_source=ig_web_button_share_sheet&igsh=MWVyeTQ1emMzMGRwaA==" target="_blank">@kacmesport_off</a>
-        </p>
-    </section>
-
-    <!-- ===== Jersey Section ===== -->
-    <section id="jersey">
-        <h2>Tenu de l'équipe</h2>
-        <p>⚠ n'pas disponible maintenent</p>
-        <img src="https://c.top4top.io/p_3531cyxrw1.png" alt="Jersey" style="max-width:300px; border-radius:10px;">
-    </section>
-
-    <!-- ===== Footer ===== -->
-    <footer>
-        &copy; 2025 KACM Esports. Tous droits réservés.
-    </footer>
-
-    <!-- ===== Modal Join the Team ===== -->
-    <div id="joinModal" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal()">&times;</span>
-            <h2>Choose the game</h2>
-            <div class="games">
-                <!-- Valorant -->
-                <div class="game">
-                    <img src="https://e.top4top.io/p_3528l8rvy0.jpg" alt="Valorant">
-                    <p>Valorant</p>
-                    <a href="https://docs.google.com/forms/d/1LqUMLKMw51bpXnBJM3KyDxO82P7xeCBhV_C--pWUTOM/viewform" target="_blank" class="apply-btn">S'inscrire</a>
-                </div>
-                <!-- Free Fire -->
-                <div class="game">
-                    <img src="https://l.top4top.io/p_352854tch0.jpg" alt="Free Fire">
-                    <p>Free Fire</p>
-                    <a href="https://docs.google.com/forms/d/1bMGOSfNUGnQk-jgwLSlI44zcYNBuf_truTaj7yuPif8/viewform" target="_blank" class="apply-btn">S'inscrire</a>
-                </div>
-                <!-- FC Mobile -->
-                <div class="game">
-                    <img src="https://f.top4top.io/p_3528zoeh61.png" alt="FC Mobile">
-                    <p>FC Mobile</p>
-                    <button class="disabled-btn" disabled>Bientôt disponible</button>
-                </div>
-                <!-- Efootball -->
-                <div class="game">
-                    <img src="https://g.top4top.io/p_3528dw56d2.jpg" alt="Efootball">
-                    <p>Efootball</p>
-                    <button class="disabled-btn" disabled>Bientôt disponible</button>
-                </div>
-            </div>
-        </div>
+    <!-- 🔹 Header -->
+    <div class="header">
+      <div class="logo" id="go-home">LMGHOUBCH__006</div>
+      <div class="cart" id="open-cart">🛒 <span class="count">0</span></div>
     </div>
 
-    <!-- ===== Script Modal ===== -->
-    <script>
-        function openModal() {
-            document.getElementById("joinModal").style.display = "block";
-        }
-        function closeModal() {
-            document.getElementById("joinModal").style.display = "none";
-        }
-        window.onclick = function(event) {
-            let modal = document.getElementById("joinModal");
-            if (event.target == modal) {
-                modal.style.display = "none";
-            }
-        }
-    </script>
+    <!-- 🏠 صفحة المتجر -->
+    <div id="shop-page">
+      <h1>LMGHOUBCH STORE</h1>
+      <p>Ultras Spirit · Sticker Drop — Marrakech</p>
+
+      <!-- 🔸 وصف -->
+      <div class="description">
+        <p>
+          <strong>Supporter du Kawkab, ça ne s'explique pas… ça se vit !</strong><br>
+          Nos stickers au design unique avec effet bombé sont faits pour les vrais fans :
+          résistants à l'eau, aux rayures, et sans laisser de traces. Parfaits pour ton ordi,
+          téléphone, scooter ou n'importe où tu veux afficher ton amour pour le KACM.
+        </p>
+        <p>🔴 <strong>Kawkab dialna, l'amour de la ville o d'l'histoire ! 🕌🔥</strong></p>
+      </div>
+
+      <div class="products">
+
+        <!-- Pack 16 -->
+        <div class="product">
+          <div class="photo"><img src="https://l.top4top.io/p_3579n4ff50.jpg" alt="Pack 16 Sticker"></div>
+          <div class="pack-title">Pack 16 Sticker</div>
+          <div class="price">20 د.م</div>
+          <button class="btn add-to-cart" data-name="Pack 16 Sticker" data-price="20">🛒 Ajouter au panier</button>
+        </div>
+
+        <!-- Pack 12 -->
+        <div class="product">
+          <div class="photo"><img src="https://i.top4top.io/p_3580vfk211.png" alt="Pack 12 Sticker"></div>
+          <div class="pack-title">Pack 12 Sticker</div>
+          <div class="price">15 د.م</div>
+          <button class="btn add-to-cart" data-name="Pack 12 Sticker" data-price="15">🛒 Ajouter au panier</button>
+        </div>
+
+        <!-- Premium Pack -->
+        <div class="product">
+          <div class="photo"><img src="https://h.top4top.io/p_3581sx69w0.png" alt="Premium Pack 31 Sticker"></div>
+          <div class="pack-title">💎 Premium Pack — 31 Stickers</div>
+          <div class="price"><span class="old">39 د.م</span> <span class="promo">29 د.م</span></div>
+          <button class="btn add-to-cart" data-name="Premium Pack (31 Stickers)" data-price="29">🛒 Ajouter au panier</button>
+        </div>
+
+        <!-- Bracelet KACM -->
+        <div class="product">
+          <div class="photo"><img src="https://i.top4top.io/p_3581j9yc31.jpg" alt="Bracelet KACM"></div>
+          <div class="pack-title">Bracelet KACM</div>
+          <div class="price">5 د.م</div>
+          <button class="btn add-to-cart" data-name="Bracelet KACM" data-price="5">🛒 Ajouter au panier</button>
+        </div>
+
+        <!-- Pack Koukabi Plus -->
+        <div class="product">
+          <div class="new-badge">🆕 Nouveau — إصدار خاص 2025</div>
+          <div class="photo"><img src="https://c.top4top.io/p_3581ofip20.png" alt="Pack Koukabi Plus"></div>
+          <div class="pack-title">🔥 Pack Koukabi Plus — 42 Stickers</div>
+          <div class="price">45 د.م</div>
+          <button class="btn add-to-cart" data-name="Pack Koukabi Plus (42 Stickers)" data-price="45">🛒 Ajouter au panier</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 🛒 سلة -->
+    <div id="cart-page">
+      <h1>🛍 سلة مشترياتي</h1>
+      <div id="cart-items"></div>
+      <div id="total"></div>
+      <button id="checkout-btn" class="btn">إتمام الطلب عبر واتساب</button><br><br>
+      <button id="clear-cart" class="btn" style="background:#444;">🗑 إفراغ السلة</button><br><br>
+      <button id="back-btn" class="btn" style="background:#333;">⬅ العودة للمتجر</button>
+    </div>
+
+    <footer>© Lmghoubch__006 — Marrakech 🇲🇦</footer>
+  </div>
+
+  <!-- سكريبت -->
+  <script>
+    const cartCount = document.querySelector('.count');
+    const addToCartButtons = document.querySelectorAll('.add-to-cart');
+    const shopPage = document.getElementById("shop-page");
+    const cartPage = document.getElementById("cart-page");
+    const openCart = document.getElementById("open-cart");
+    const goHome = document.getElementById("go-home");
+    const backBtn = document.getElementById("back-btn");
+    const clearCartBtn = document.getElementById("clear-cart");
+    const cartItemsDiv = document.getElementById("cart-items");
+    const totalDiv = document.getElementById("total");
+    const checkoutBtn = document.getElementById("checkout-btn");
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cartCount.textContent = cart.length;
+
+    addToCartButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const name = btn.dataset.name;
+        const price = btn.dataset.price;
+        cart.push({ name, price });
+        localStorage.setItem("cart", JSON.stringify(cart));
+        cartCount.textContent = cart.length;
+        btn.textContent = '✅ تمت الإضافة';
+        btn.disabled = true;
+        setTimeout(() => {
+          btn.textContent = '🛒 Ajouter au panier';
+          btn.disabled = false;
+        }, 1500);
+      });
+    });
+
+    openCart.addEventListener("click", showCart);
+    backBtn.addEventListener("click", () => { cartPage.style.display = "none"; shopPage.style.display = "block"; });
+    goHome.addEventListener("click", () => { cartPage.style.display = "none"; shopPage.style.display = "block"; });
+
+    function showCart() {
+      shopPage.style.display = "none";
+      cartPage.style.display = "block";
+      const items = JSON.parse(localStorage.getItem("cart")) || [];
+      cartItemsDiv.innerHTML = "";
+      totalDiv.innerHTML = "";
+      let total = 0;
+
+      if (items.length === 0) {
+        cartItemsDiv.innerHTML = "<p>سلتك فارغة حاليا 😅</p>";
+        checkoutBtn.style.display = "none";
+        clearCartBtn.style.display = "none";
+      } else {
+        checkoutBtn.style.display = "block";
+        clearCartBtn.style.display = "block";
+        items.forEach((item, index) => {
+          cartItemsDiv.innerHTML += `
+            <div class="cart-item">
+              <span>${item.name}</span>
+              <span>${item.price} د.م</span>
+              <button onclick="removeItem(${index})">❌</button>
+            </div>`;
+          total += parseFloat(item.price);
+        });
+        totalDiv.innerHTML = `<h3>المجموع: ${total} د.م</h3>`;
+      }
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      cartCount.textContent = cart.length;
+      showCart();
+    }
+
+    clearCartBtn.addEventListener("click", () => {
+      if (confirm("هل أنت متأكد من إفراغ السلة؟")) {
+        cart = [];
+        localStorage.setItem("cart", JSON.stringify(cart));
+        cartCount.textContent = 0;
+        showCart();
+      }
+    });
+
+    checkoutBtn.addEventListener("click", () => {
+      const items = JSON.parse(localStorage.getItem("cart")) || [];
+      let message = "السلام عليكم، أريد إتمام الطلب:\n\n";
+      let total = 0;
+      items.forEach(item => {
+        message += `• ${item.name} — ${item.price} د.م\n`;
+        total += parseFloat(item.price);
+      });
+      message += `\nالمجموع: ${total} د.م`;
+      const phone = "212632376024";
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank");
+    });
+  </script>
 </body>
 </html>
